@@ -1,0 +1,4 @@
+Acessar aplicação no render:
+
+https://django-pratica.onrender.com/produtos/visualizar/
+(temporario para testes)
